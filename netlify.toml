@@ -15,13 +15,6 @@
   status = 404
   force = true
 
-# Missing documents: serve a tiny placeholder (200) instead of a 404, so the
-# "Coming soon" check doesn't log console errors. Real files always win over this rule.
-[[redirects]]
-  from = "/assets/docs/*"
-  to = "/assets/docs-missing.txt"
-  status = 200
-
 [[headers]]
   for = "/assets/fonts/*"
   [headers.values]

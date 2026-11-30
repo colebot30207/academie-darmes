@@ -25,28 +25,6 @@
     });
   }
 
-  /* ---------- Document links: show "Coming soon" when the PDF isn't uploaded yet ---------- */
-  document.querySelectorAll("[data-doc]").forEach(function (link) {
-    var href = link.getAttribute("href");
-    fetch(href, { method: "HEAD", cache: "no-store" })
-      .then(function (res) {
-        var type = res.headers.get("content-type") || "";
-        // On Netlify, missing docs are rewritten to a small text placeholder (see netlify.toml),
-        // so anything that isn't a real PDF counts as "not uploaded yet".
-        if (!res.ok || type.indexOf("application/pdf") === -1) markMissing(link);
-      })
-      .catch(function () { markMissing(link); });
-  });
-  function markMissing(link) {
-    link.classList.add("is-missing");
-    link.removeAttribute("href");
-    link.removeAttribute("target");
-    link.setAttribute("aria-disabled", "true");
-    link.setAttribute("role", "link");
-    var status = link.querySelector(".doc-status");
-    if (status) status.textContent = "Coming soon";
-  }
-
   /* ---------- Contact form (Web3Forms) ---------- */
   var form = document.getElementById("contact-form");
   if (!form) return;

@@ -251,11 +251,6 @@ p { margin: 0 0 1em; }
   display: inline-flex; align-items: center; gap: 6px;
 }
 .doc-status::after { content: "↗"; font-size: 1rem; }
-.doc-link.is-missing { background: transparent; border-left-color: var(--line); cursor: default; }
-.doc-link.is-missing:hover { border-color: var(--line); }
-.doc-link.is-missing .doc-title { color: var(--muted); }
-.doc-link.is-missing .doc-status { color: var(--muted); font-weight: 500; }
-.doc-link.is-missing .doc-status::after { content: none; }
 
 .classes-photo img { width: 100%; border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; }
 

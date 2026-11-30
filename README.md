@@ -7,7 +7,7 @@ Plain HTML/CSS/vanilla JS. No framework, no build step. Hosted on Netlify; pushi
 index.html            the whole page
 css/styles.css        all styles (color tokens at the top)
 js/config.js          settings: Web3Forms access key lives here
-js/main.js            mobile menu, "Coming soon" doc check, contact form
+js/main.js            mobile menu, contact form
 assets/docs/          PDFs linked from the Classes & Membership buttons
 assets/img/           optimized WebP images used by the site
 assets/logo/          original logos + transparent PNG versions
@@ -16,21 +16,20 @@ assets/fonts/         self-hosted Cormorant Garamond + Inter (latin subset)
 netlify.toml          headers, www→apex redirect, missing-doc rewrite
 ```
 
-## Swap or add a document
+## Swap a document
 
-The four buttons in **Classes & Membership** point to these exact filenames:
+The four buttons in **Classes & Membership** open these files in a new tab:
 
-| Button          | File                              |
-|-----------------|-----------------------------------|
-| Class Schedule  | `assets/docs/schedule.pdf`        |
-| Private Lessons | `assets/docs/private-lessons.pdf` |
-| Pricing         | `assets/docs/pricing.pdf`         |
-| Membership Form | `assets/docs/membership-form.pdf` |
+| Button             | File                                | Source (Spring 2027)                     |
+|--------------------|-------------------------------------|------------------------------------------|
+| Schedule           | `assets/docs/schedule.pdf`          | A d'A Schedule - Spring 2027.pdf         |
+| Pricing            | `assets/docs/pricing.pdf`           | A d'A Pricing Structure - Spring 2027.pdf|
+| Membership Forms   | `assets/docs/membership-forms.pdf`  | A d'A Member Packet - Spring 2027.pdf    |
+| USA Fencing Waiver | `assets/docs/usa-fencing-waiver.pdf`| USA Fencing Waiver.pdf                   |
 
-1. Save the new PDF into `assets/docs/` with the matching filename (overwrite the old one to update it).
-2. Commit and push. The button goes live automatically. Any file that isn't there shows **Coming soon**.
-
-Docs are served with `max-age=0`, so updated PDFs show up right away.
+To update one, save the new PDF over the old file with the **same filename**, then commit and push.
+Docs are served with `max-age=0`, so changes show up right away. Prices and class times are
+never typed onto the page; the PDFs are the source of truth.
 
 ## Edit a coach card
 
