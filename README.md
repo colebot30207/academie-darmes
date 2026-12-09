@@ -26,6 +26,9 @@ The four buttons in **Classes & Membership** open these files in a new tab:
 | Pricing            | `assets/docs/pricing.pdf`           | A d'A Pricing Structure - Spring 2027.pdf|
 | Membership Forms   | `assets/docs/membership-forms.pdf`  | A d'A Member Packet - Spring 2027.pdf    |
 | USA Fencing Waiver | `assets/docs/usa-fencing-waiver.pdf`| USA Fencing Waiver.pdf                   |
+| Taste of Fencing (header, hero splash, gold button) | `assets/docs/taste-of-fencing.pdf` | made from "Taste of Fencing - Ad - Hi Res.png" (letter, 150 dpi) |
+
+The gold "Tournaments" button links to https://www.askfred.net/.
 
 To update one, save the new PDF over the old file with the **same filename**, then commit and push.
 Docs are served with `max-age=0`, so changes show up right away. Prices and class times are

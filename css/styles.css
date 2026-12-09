@@ -183,8 +183,10 @@ p { margin: 0 0 1em; }
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 .site-nav .header-cta { width: 100%; }
+.site-nav li a.nav-feature { color: var(--gold); }
+.site-nav li a.nav-feature::after { content: " ↗"; font-family: var(--sans); font-size: 0.7em; }
 
-@media (min-width: 860px) {
+@media (min-width: 1024px) {
   .nav-toggle { display: none; }
   .site-nav {
     position: static; display: flex !important; align-items: center; gap: 36px;
@@ -197,6 +199,11 @@ p { margin: 0 0 1em; }
     color: rgba(255, 255, 255, 0.86);
   }
   .site-nav li a:hover { color: var(--gold); }
+  .site-nav li a.nav-feature {
+    color: var(--gold); padding: 7px 14px;
+    border: 1px solid rgba(253, 193, 38, 0.6); border-radius: var(--radius);
+  }
+  .site-nav li a.nav-feature:hover { background: rgba(253, 193, 38, 0.12); }
   .site-nav .header-cta { width: auto; min-height: 44px; padding: 0 22px; }
   .brand img { width: 45px; }
 }
@@ -227,6 +234,23 @@ p { margin: 0 0 1em; }
   .hero-content { padding-block: 120px 96px; }
 }
 
+/* Taste of Fencing splash: stacked under the hero text on phones, right column on desktop. */
+.hero-grid { display: grid; gap: 36px; align-items: end; }
+.hero-splash {
+  display: block; justify-self: start;
+  width: min(62vw, 280px);
+  border-radius: 6px; overflow: hidden;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(253, 193, 38, 0.45);
+  transition: box-shadow .2s;
+}
+.hero-splash img { display: block; width: 100%; height: auto; }
+.hero-splash:hover { box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4), 0 0 0 2px var(--gold); }
+@media (min-width: 600px) { .hero-splash { width: 300px; } }
+@media (min-width: 1024px) {
+  .hero-grid { grid-template-columns: 1fr 380px; gap: 56px; align-items: center; }
+  .hero-splash { width: 380px; justify-self: end; }
+}
+
 /* ---------- Classes ---------- */
 .classes-grid { display: grid; gap: 48px; }
 .doc-list {
@@ -251,6 +275,12 @@ p { margin: 0 0 1em; }
   display: inline-flex; align-items: center; gap: 6px;
 }
 .doc-status::after { content: "↗"; font-size: 1rem; }
+
+/* Philip's button graphics, centered under the document buttons. */
+.feature-buttons { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 32px; }
+.img-btn { display: block; width: min(100%, 340px); border-radius: 6px; transition: filter .2s; }
+.img-btn img { display: block; width: 100%; height: auto; }
+.img-btn:hover { filter: brightness(1.1); }
 
 .classes-photo img { width: 100%; border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; }
 

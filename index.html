@@ -76,6 +76,7 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
+          <li><a class="nav-feature" href="assets/docs/taste-of-fencing.pdf" target="_blank" rel="noopener">Taste of Fencing</a></li>
           <li><a href="#classes">Classes</a></li>
           <li><a href="#coaches">Coaches</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -94,11 +95,19 @@
            srcset="assets/img/facility-empty-gym-640.webp 640w, assets/img/facility-empty-gym-960.webp 960w, assets/img/facility-empty-gym-1280.webp 1280w, assets/img/facility-empty-gym-1672.webp 1672w"
            sizes="100vw" width="1672" height="941" fetchpriority="high"
            alt="The fencing hall at Académie d'Armes: a wide wooden floor marked with fencing strips under high windows">
-      <div class="container hero-content">
-        <h1 id="hero-title">Fencing in Lambertville</h1>
-        <span class="hero-rule" aria-hidden="true"></span>
-        <p class="hero-tagline">Expert fencing instruction for every level, continuing a 45-year Lambertville tradition.</p>
-        <a class="btn btn-gold" href="#contact">Get in touch</a>
+      <div class="container hero-content hero-grid">
+        <div class="hero-text">
+          <h1 id="hero-title">Fencing in Lambertville</h1>
+          <span class="hero-rule" aria-hidden="true"></span>
+          <p class="hero-tagline">Expert fencing instruction for every level, continuing a 45-year Lambertville tradition.</p>
+          <a class="btn btn-gold" href="#contact">Get in touch</a>
+        </div>
+        <a class="hero-splash" href="assets/docs/taste-of-fencing.pdf" target="_blank" rel="noopener">
+          <img src="assets/img/taste-of-fencing-splash-640.webp"
+               srcset="assets/img/taste-of-fencing-splash-360.webp 360w, assets/img/taste-of-fencing-splash-640.webp 640w, assets/img/taste-of-fencing-splash-960.webp 960w"
+               sizes="(min-width: 1024px) 380px, (min-width: 600px) 300px, 62vw" width="960" height="960" decoding="async"
+               alt="Taste of Fencing: a 4-week introductory course. Register now (opens PDF)">
+        </a>
       </div>
     </section>
 
@@ -124,6 +133,19 @@
             <li><a class="doc-link" href="assets/docs/usa-fencing-waiver.pdf" target="_blank" rel="noopener">
               <span class="doc-title">USA Fencing Waiver</span><span class="doc-status">PDF</span></a></li>
           </ul>
+
+          <div class="feature-buttons">
+            <a class="img-btn" href="assets/docs/taste-of-fencing.pdf" target="_blank" rel="noopener">
+              <img src="assets/img/btn-taste-of-fencing-400.webp"
+                   srcset="assets/img/btn-taste-of-fencing-400.webp 400w, assets/img/btn-taste-of-fencing-800.webp 800w"
+                   sizes="340px" width="800" height="143" loading="lazy" decoding="async" alt="Taste of Fencing (PDF)">
+            </a>
+            <a class="img-btn" href="https://www.askfred.net/" target="_blank" rel="noopener">
+              <img src="assets/img/btn-tournaments-400.webp"
+                   srcset="assets/img/btn-tournaments-400.webp 400w, assets/img/btn-tournaments-800.webp 800w"
+                   sizes="340px" width="800" height="124" loading="lazy" decoding="async" alt="Tournaments on askfred.net">
+            </a>
+          </div>
         </div>
 
         <figure class="classes-photo">
@@ -269,6 +291,7 @@
               <label for="f-interest">I’m interested in</label>
               <select id="f-interest" name="interest" required>
                 <option value="" selected disabled>Choose one</option>
+                <option>Taste of Fencing</option>
                 <option>Group classes</option>
                 <option>Private lessons</option>
                 <option>Membership</option>
